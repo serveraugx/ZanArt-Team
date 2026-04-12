@@ -1,0 +1,3 @@
+void printWelcomeMessage();
+
+void signUp();
